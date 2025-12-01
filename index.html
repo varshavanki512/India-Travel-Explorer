@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Incredible India Travels</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-content">
+      <div class="logo">🇮🇳 Incredible India</div>
+      <ul class="nav-links">
+        <li><a href="#discover">Destinations</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <h1>Explore Incredible India</h1>
+    <p>Discover culture, spirituality, mountains, beaches & heritage wonders.</p>
+
+    <div class="search">
+      <input id="searchInput" placeholder="Search place or state (e.g., Kerala, Goa, AP)..." />
+      <button onclick="filterDestinations()">Search</button>
+    </div>
+  </header>
+
+  <!-- DISCOVER -->
+  <section id="discover" class="section">
+    <h2>Top Indian Destinations</h2>
+
+    <div class="filters">
+      <button onclick="filterByCategory('all')">All</button>
+      <button onclick="filterByCategory('mountain')">Mountains</button>
+      <button onclick="filterByCategory('beach')">Beaches</button>
+      <button onclick="filterByCategory('heritage')">Heritage</button>
+      <button onclick="filterByCategory('spiritual')">Spiritual</button>
+    </div>
+
+    <div id="destinationGrid" class="grid"></div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="section">
+    <h2> Why Travel With Us?</h2>
+
+    <div class="features-grid">
+      <div class="feature"> Custom Packages</div>
+      <div class="feature"> Pan-India Tours</div>
+      <div class="feature"> Best Hotels</div>
+      <div class="feature"> Verified Reviews</div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="section">
+    <h2> Traveler Reviews</h2>
+    <div id="reviewsGrid" class="grid"></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <h2> Contact Us</h2>
+    <p>Email: incredibletravels@gmail.com</p>
+    <p>Phone: +91 98765 43210</p>
+  </section>
+
+  <footer class="footer">
+    © 2025 Incredible India Travels
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
